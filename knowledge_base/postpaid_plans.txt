@@ -1,0 +1,27 @@
+NexaTel Postpaid Plans
+
+NexaPostpaid 499
+- Monthly rental: ₹499
+- Data: 50 GB
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Included
+- Data rollover: Up to 100 GB
+
+NexaPostpaid 699
+- Monthly rental: ₹699
+- Data: 100 GB
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Included
+- Data rollover: Up to 200 GB
+- International roaming add-on eligibility: Yes
+
+NexaPostpaid 999
+- Monthly rental: ₹999
+- Data: 200 GB
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Included
+- Data rollover: Up to 300 GB
+- International roaming benefits: Included in selected countries

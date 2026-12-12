@@ -1,0 +1,12 @@
+NexaTel Roaming, MNP and VAS
+
+International roaming charges depend on destination, service, roaming pack,
+voice usage, SMS usage and data usage. Do not invent country-specific prices.
+
+MNP requests can fail due to incorrect customer information, eligibility,
+outstanding obligations, invalid requests, incorrect UPC or regulatory rules.
+Do not guarantee completion dates without system confirmation.
+
+Optional VAS can include caller tunes, entertainment subscriptions,
+SMS packs and premium content services.
+Do not claim that a VAS has been cancelled without system confirmation.

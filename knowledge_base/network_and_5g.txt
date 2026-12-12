@@ -1,0 +1,25 @@
+NexaTel Network and 5G Support
+
+Common issues:
+- No signal
+- Weak signal
+- Dropped calls
+- Poor voice quality
+- Mobile data not working
+- Slow internet
+- 4G/5G not appearing
+
+Basic troubleshooting:
+1. Toggle airplane mode for 10 seconds.
+2. Restart the device.
+3. Check network mode.
+4. Check SIM placement.
+5. Check whether the plan is active.
+6. Check whether the data allowance is exhausted.
+7. Escalate if unresolved.
+
+5G availability depends on location, device compatibility, SIM compatibility,
+network coverage and an eligible plan.
+
+Do not claim that a specific location has 5G coverage without current
+network information.

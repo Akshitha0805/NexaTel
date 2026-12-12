@@ -1,0 +1,15 @@
+NexaTel SIM and eSIM Services
+
+NexaTel supports physical SIM activation, SIM replacement,
+eSIM activation, SIM upgrade, SIM blocking and eligible SIM unblocking.
+
+Lost SIM:
+- Recommend blocking the SIM immediately.
+- Replacement can be requested through authorized NexaTel channels.
+
+eSIM:
+- Device must support eSIM.
+- Device must be compatible with NexaTel eSIM service.
+- Activation instructions are provided after eligibility verification.
+
+SIM replacement may require identity verification at an authorized store.

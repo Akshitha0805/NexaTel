@@ -1,0 +1,45 @@
+NexaTel Prepaid Mobile Plans
+
+₹199 Plan
+- Validity: 28 days
+- Data: 1.5 GB/day
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Yes, where available
+
+₹299 Plan
+- Validity: 28 days
+- Data: 2 GB/day
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Yes
+
+₹399 Plan
+- Validity: 56 days
+- Data: 2 GB/day
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Yes
+
+₹499 Plan
+- Validity: 84 days
+- Data: 2 GB/day
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Yes
+- Weekend data rollover: Yes
+
+₹699 Plan
+- Validity: 84 days
+- Data: 3 GB/day
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Yes
+- Weekend data rollover: Yes
+
+₹999 Plan
+- Validity: 180 days
+- Data: 2 GB/day
+- Voice: Unlimited
+- SMS: 100/day
+- 5G: Yes

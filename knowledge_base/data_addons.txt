@@ -1,0 +1,9 @@
+NexaTel Prepaid Data Add-ons
+
+₹29: 2 GB
+₹49: 6 GB
+₹99: 12 GB
+₹149: 25 GB
+
+Data add-ons remain valid until the active base plan expires.
+They do not extend the base-plan validity.

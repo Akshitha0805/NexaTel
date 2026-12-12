@@ -1,0 +1,8 @@
+google-genai
+pyaudio
+numpy
+twilio
+fastapi
+uvicorn[standard]
+audioop-lts
+python-dotenv

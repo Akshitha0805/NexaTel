@@ -1,0 +1,32 @@
+[
+  {
+    "customer_id": "CUST001",
+    "mobile_number": "+919000000001",
+    "name": "Rahul Sharma",
+    "plan": "\u20b9499 Prepaid",
+    "plan_expiry": "2026-11-15",
+    "data_remaining_gb": 1.8,
+    "sim_type": "Physical SIM",
+    "account_type": "Prepaid"
+  },
+  {
+    "customer_id": "CUST002",
+    "mobile_number": "+919346234308",
+    "name": "Akshitha Nallamothu",
+    "plan": "NexaPostpaid 699",
+    "plan_expiry": "Monthly billing",
+    "data_remaining_gb": 62.4,
+    "sim_type": "eSIM",
+    "account_type": "Postpaid"
+  },
+  {
+    "customer_id": "CUST003",
+    "mobile_number": "+916300532531",
+    "name": "Hemanth Nag Bitra",
+    "plan": "NexaPostpaid 699",
+    "plan_expiry": "Monthly billing",
+    "data_remaining_gb": 62.4,
+    "sim_type": "eSIM",
+    "account_type": "Postpaid"
+  }
+]

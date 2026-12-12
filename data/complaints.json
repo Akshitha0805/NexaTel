@@ -1,0 +1,20 @@
+[
+  {
+    "complaint_id": "NT-1001",
+    "customer_id": "CUST001",
+    "category": "HUMAN_ESCALATION",
+    "description": "Network issue, customer unable to provide technical details. Summary: The customer is experiencing network issues but cannot provide specific details for troubleshooting. Basic diagnosis couldn't be performed. Escalating to a live agent for further assistance.",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "created_at": "2026-09-22T21:53:34"
+  },
+  {
+    "complaint_id": "NT-1002",
+    "customer_id": "CUST002",
+    "category": "data",
+    "description": "Mobile data not working after basic troubleshooting.",
+    "priority": "MEDIUM",
+    "status": "OPEN",
+    "created_at": "2026-09-24T13:05:00"
+  }
+]

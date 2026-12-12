@@ -1,0 +1,34 @@
+NexaFiber Broadband Plans
+
+NexaFiber 499
+- Up to 100 Mbps
+- ₹499/month
+- Unlimited data
+- Wi-Fi router available with eligible installation
+
+NexaFiber 699
+- Up to 200 Mbps
+- ₹699/month
+- Unlimited data
+- Wi-Fi router included
+
+NexaFiber 999
+- Up to 500 Mbps
+- ₹999/month
+- Unlimited data
+- Wi-Fi 6 router included
+
+NexaFiber 1499
+- Up to 1 Gbps
+- ₹1499/month
+- Unlimited data
+- Wi-Fi 6 router included
+
+Broadband troubleshooting:
+- Check router power.
+- Check WAN/internet indicator.
+- Restart router.
+- Wait 2-3 minutes.
+- Check cables.
+- Check whether all devices are affected.
+- Escalate if unresolved.

@@ -1,0 +1,18 @@
+NexaTel Recharge and Billing Policies
+
+Recharge normally reflects within 5 minutes.
+In rare cases activation can take up to 30 minutes.
+If money was deducted but recharge is not credited after 30 minutes,
+the customer should contact support.
+
+Failed recharges are automatically refunded to the original payment method.
+Refunds for failed transactions normally take 3-7 business days.
+
+Customers should keep their transaction ID for recharge complaints.
+
+Billing issues can include unexpected charges, incorrect bills,
+duplicate charges, failed payments, refunds, late payments,
+plan charges, roaming charges and VAS charges.
+
+The AI must never guess a customer's actual bill amount.
+Complex billing disputes should be escalated to a human.
