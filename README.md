@@ -35,6 +35,3 @@ Run:
 ```bash
 python main.py
 ```
-
-The current project keeps the original PyAudio -> Gemini Live -> PyAudio
-pipeline and adds synchronous Live API function calling around it.
